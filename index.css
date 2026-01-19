@@ -1,0 +1,48 @@
+body{
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    height: auto;
+    width: auto;
+    overflow: hidden;
+    justify-content: center;
+    background-color: transparent;
+}
+
+.image-container{
+    height: 300px;
+    width: 300px;
+    position: relative;
+    display: inline-block;
+    
+}
+
+.background-container{
+    text-align: center;
+    height: 385px;
+    width: 300px;
+    background-color: white;
+}
+
+button{
+    margin-top: 10px;
+    height: 40px;
+    width: 150px;   
+    border: solid 2px;
+    cursor: pointer;
+    border-radius: 9px;
+    font-family: "EB Garamond", serif;
+    font-size: 20px;
+    background-color: lightgray;
+}
+
+.dice-number{
+    color: black;
+    position: absolute;
+    font-size: 50px;
+    margin-left: 150px;
+    margin-top: 135px;
+    transform: translate(-50%, -50%);
+    font-family: "EB Garamond", serif;
+}
